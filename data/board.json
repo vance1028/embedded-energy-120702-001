@@ -1,7 +1,7 @@
 {
   "ram": 96,
-  "flash": 64,
-  "page": 16,
+  "flash": 512,
+  "page": 128,
   "regs": {
     "mux": 0,
     "rate": 16,
@@ -11,7 +11,7 @@
     "reference": 0
   },
   "clear": [],
-  "sector": 32,
+  "sector": 256,
   "storageType": "nor",
   "retainRamBytes": 0
 }

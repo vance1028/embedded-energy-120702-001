@@ -8,6 +8,8 @@
   "type": "module",
   "scripts": {
     "board": "node bench/board.mjs",
+    "station": "node bin/station.mjs run",
+    "capabilities": "node bin/station.mjs capabilities",
     "test": "node --test"
   }
 }

@@ -1,0 +1,58 @@
+{
+  "comment": "测量办理程序自身的合成仪表配置。board.json/contract.json 描述板卡与硬时序，本文件描述波形、量程、切换表与运行剖面，可整体替换数据目录重复运行。",
+  "regmap": {
+    "mux": {
+      "modeBit": 15,
+      "tableBit": 8,
+      "rangeShift": 12,
+      "rangeMask": 3,
+      "channelMask": 255,
+      "modeScan": 0,
+      "modeSimultaneous": 1
+    },
+    "rate": {
+      "codeMask": 255
+    }
+  },
+  "switchTables": {
+    "default": [0, 1, 2, 3],
+    "legacy": [3, 2, 0, 1]
+  },
+  "ranges": [
+    { "id": 0, "name": "unified", "fullScale": 32767, "gain": 1 },
+    { "id": 1, "name": "sensitive", "fullScale": 8192, "gain": 4 }
+  ],
+  "waveform": {
+    "seed": 20261208,
+    "amplitudeCode": 12000,
+    "voltageCrossOffsetUs": 6,
+    "currentPhaseErrorUs": 10,
+    "trendStepCode": 37
+  },
+  "profiles": {
+    "full": {
+      "horizonFrames": 220,
+      "reserveFrames": 72,
+      "referencePeriodTicks": 1600,
+      "trendIntervalFrames": 40,
+      "trendMinIntervalFrames": 80,
+      "trendAcceptGap": 1,
+      "phaseFullCycles": 10,
+      "phaseShortCycles": 3,
+      "pollEveryFrames": 8
+    },
+    "compact": {
+      "horizonFrames": 120,
+      "reserveFrames": 40,
+      "referencePeriodTicks": 640,
+      "trendIntervalFrames": 24,
+      "trendMinIntervalFrames": 48,
+      "trendAcceptGap": 1,
+      "phaseFullCycles": 8,
+      "phaseShortCycles": 4,
+      "pollEveryFrames": 4,
+      "busyGapFrames": 14,
+      "newHalfFrames": 4
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "timerMod": 256,
+  "periodUs": 80,
+  "phaseToleranceUs": 13,
+  "settleUs": 7,
+  "modes": {
+    "scan": {
+      "slots": 4,
+      "perSlotUs": 9
+    },
+    "simultaneous": {
+      "slots": 2,
+      "perSlotUs": 18
+    }
+  },
+  "channels": [
+    "voltage",
+    "current",
+    "reference",
+    "trend"
+  ],
+  "dma": {
+    "halfBytes": 48,
+    "sampleBytes": 2
+  },
+  "triggerWindow": [
+    250,
+    259
+  ],
+  "trend": {
+    "minRate": 4,
+    "normalRate": 8,
+    "acceptGap": 2
+  }
+}

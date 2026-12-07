@@ -1,0 +1,17 @@
+{
+  "ram": 96,
+  "flash": 64,
+  "page": 16,
+  "regs": {
+    "mux": 0,
+    "rate": 16,
+    "trigger": 250,
+    "half": 0,
+    "generation": 1,
+    "reference": 0
+  },
+  "clear": [],
+  "sector": 32,
+  "storageType": "nor",
+  "retainRamBytes": 0
+}

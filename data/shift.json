@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "at": 8,
+      "device": "adc",
+      "fields": {
+        "trigger": 250,
+        "rate": 16
+      }
+    },
+    {
+      "at": 11,
+      "device": "reference",
+      "fields": {
+        "edge": 252,
+        "offsetUs": [
+          -2,
+          3
+        ]
+      }
+    },
+    {
+      "at": 15,
+      "device": "dma",
+      "fields": {
+        "half": 0,
+        "generation": 1,
+        "end": 254
+      }
+    },
+    {
+      "at": 18,
+      "device": "adc",
+      "fields": {
+        "mux": 1,
+        "trigger": 255
+      }
+    },
+    {
+      "at": 25,
+      "device": "dma",
+      "fields": {
+        "half": 1,
+        "generation": 1,
+        "end": 2
+      }
+    },
+    {
+      "at": 30,
+      "device": "adc",
+      "fields": {
+        "mux": 2,
+        "trigger": 4
+      }
+    },
+    {
+      "at": 39,
+      "device": "dma",
+      "fields": {
+        "half": 0,
+        "generation": 2,
+        "end": 5
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "phase-1",
+      "at": 10,
+      "channels": [
+        0,
+        1
+      ],
+      "needsReference": true,
+      "allowShort": true
+    },
+    {
+      "id": "trend",
+      "at": 17,
+      "channel": 3,
+      "requestedRate": 8,
+      "acceptRate": 4
+    },
+    {
+      "id": "follow",
+      "at": 27,
+      "channels": [
+        0,
+        1
+      ],
+      "requiredWindow": [
+        250,
+        261
+      ]
+    }
+  ]
+}
